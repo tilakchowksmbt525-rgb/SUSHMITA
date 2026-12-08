@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glimmer & Grace | Handmade Jewellery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h2 class="logo">Glimmer & Grace ✨</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="cart-btn" onclick="showCart()">
+            🛍 Cart (<span id="cart-count">0</span>)
+        </button>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">HANDCRAFTED WITH LOVE</p>
+            <h1>Jewellery That Tells Your Story</h1>
+            <p>
+                Discover beautiful handmade jewellery,
+                designed to make every moment special.
+            </p>
+            <a href="#shop" class="main-btn">Explore Collection</a>
+        </div>
+    </section>
+
+    <section class="shop" id="shop">
+        <h2>Our Beautiful Collection</h2>
+        <p class="subtitle">Handmade pieces, made just for you.</p>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search jewellery..."
+        >
+
+        <div class="products" id="product-list">
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=600" alt="Golden earrings">
+                <h3>Golden Earrings</h3>
+                <p>₹499</p>
+                <button onclick="addToCart('Golden Earrings',499)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=600" alt="Pearl bracelet">
+                <h3>Pearl Bracelet</h3>
+                <p>₹399</p>
+                <button onclick="addToCart('Pearl Bracelet',399)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600" alt="Elegant necklace">
+                <h3>Elegant Necklace</h3>
+                <p>₹699</p>
+                <button onclick="addToCart('Elegant Necklace',699)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=600" alt="Fashion ring">
+                <h3>Fashion Ring</h3>
+                <p>₹299</p>
+                <button onclick="addToCart('Fashion Ring',299)">
+                    Add to Cart
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>Our Story</h2>
+        <p>
+            Every jewellery piece is created with creativity,
+            passion and love. We believe handmade jewellery
+            is more than an accessory — it's an expression
+            of your personality.
+        </p>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Let's Connect!</h2>
+        <p>Want a custom handmade jewellery piece?</p>
+        <a href="https://wa.me/91YOURNUMBER" target="_blank">
+            Order on WhatsApp
+        </a>
+    </section>
+
+    <footer>
+        <p>© 2026 Glimmer & Grace | Handmade with ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
